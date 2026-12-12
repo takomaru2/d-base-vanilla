@@ -601,17 +601,21 @@
   margin-inline: auto;
 }
 
-.map-wrapper {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-
-  gap: 50px;
-}
-
 .map-text {
   font-size: var(--font-size-lg);
-  width: 500px;
+  margin-bottom: 50px;
+}
+
+.access-map {
+  width: 100%;
+  height: 450px;
+}
+
+.access-map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: none;
 }
 
 .map {
