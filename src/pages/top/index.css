@@ -634,19 +634,15 @@
   .access-section {
     width: 100%;
   }
-  .map-wrapper {
-    flex-direction: column-reverse;
-    row-gap: 20px;
 
-    .map-text {
-      width: 300px;
-      font-size: var(--font-size-sm);
-    }
+  .map-text {
+    font-size: var(--font-size-sm);
+    margin-inline: 40px;
+  }
 
-    .map {
-      width: 340px;
-      height: 200px;
-    }
+  .map {
+    width: 340px;
+    height: 200px;
   }
 }
 
