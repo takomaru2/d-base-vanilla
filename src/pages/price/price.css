@@ -54,9 +54,10 @@
   }
 
   .price {
-    font-size: clamp(30px, 3.8vw, 48px);
+    font-size: clamp(30px, 3vw, 48px);
     overflow-wrap: break-word;
     font-weight: bold;
+    white-space: nowrap;
   }
 
   .description {
