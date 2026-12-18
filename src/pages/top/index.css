@@ -703,6 +703,7 @@
 .question-text {
   text-align: left;
   letter-spacing: 0.05em;
+  color: var(--colorBlack);
 }
 
 .question-img {

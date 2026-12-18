@@ -67,6 +67,7 @@
     padding: 5px 15px;
     border-radius: 1px;
     letter-spacing: 2px;
+    color: var(--colorBlack);
   }
 
   .mobile-menu.open {
