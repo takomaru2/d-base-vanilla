@@ -81,6 +81,7 @@
     row-gap: 50px;
     text-align: center;
     padding-top: 30px;
+    overflow-y: auto;
 
     object-fit: cover;
     position: fixed;
